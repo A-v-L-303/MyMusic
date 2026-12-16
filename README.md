@@ -10,7 +10,7 @@ MyMusic soll die strukturierte Verwaltung privater Musiksammlungen ermöglichen.
 
 Benutzer können ihre Sammlung durchsuchen, filtern und sortieren, Records mit vollständiger Track-Liste pflegen, Metadaten automatisch über die Discogs-API abrufen und den physischen Zustand nach dem Goldmine-Standard bewerten.
 
-Das Projekt dient gleichzeitig als **Portfolioarbeit** und demonstriert den Einsatz moderner .NET- und Angular-Technologien in einer produktionsreifen Webanwendung.
+In diesem Projekt wurde der Einsatz von AI mit modernen Architekturkonzepten, .NET- und Angular-Technologien in einer produktionsreifen Webanwendung ausprobiert.
 
 Die vollständige Projektdokumentation ist im [Wiki](https://github.com/A-v-L-303/MyMusic/wiki) verfügbar.
 
